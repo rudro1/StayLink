@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* DaisyUI Themes */
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark;
+}
+
+/* --- LIGHT THEME --- */
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+
+  --color-primary: #2c2c2c; /* Deep modern gray */
+  --color-secondary: #e63956; /* Vibrant red-pink accent */
+  --color-base-100: #ffffff; /* Background */
+  --color-base-200: #f7f7f7; /* Card / section background */
+  --color-base-300: #e3e3e3; /* Borders / hover layers */
+  --color-accent: #6c6c6c; /* Muted gray for icons/text */
+  --color-info: #3b82f6;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+}
+
+/* --- DARK THEME --- */
+@plugin "daisyui/theme" {
+  name: "dark";
+
+  --color-primary: #f5f5f5; /* Light text */
+  --color-secondary: #ff4d6d; /* Brighter accent red */
+  --color-base-100: #121212; /* Deep dark background */
+  --color-base-200: #1e1e1e; /* Cards */
+  --color-base-300: #2a2a2a; /* Borders / inputs */
+  --color-accent: #9ca3af; /* Muted gray */
+  --color-info: #60a5fa;
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+  --color-error: #f87171;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes liquidFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Optional: gradient animation for StayLink logo */
+.logo-gradient {
+  background: linear-gradient(90deg, #403f3f, #d72050, #403f3f);
+  background-size: 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: liquidFlow 6s ease infinite;
+}

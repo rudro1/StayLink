@@ -1,0 +1,32 @@
+ [
+  {
+    "title": "Single & Clean Rooms",
+    "description": "Spacious, well-maintained rooms with fresh linens and daily housekeeping for a cozy stay.",
+    "image":"/src/assets/Features/home.gif"
+  },
+  {
+    "title": "Free High-Speed Wi-Fi",
+    "description": "Unlimited, reliable internet access available throughout the property — perfect for work or leisure.",
+    "image": "/src/assets/Features/wifi.png"
+  },
+  {
+    "title": "24-Hour Electricity Backup",
+    "description": "Stay comfortable and connected with a full-time power backup system in case of outages.",
+    "image": "/src/assets/Features/electric.gif"
+  },
+  {
+    "title": "Air Conditioning",
+    "description": "Every room features individually controlled air conditioning for personalized comfort.",
+    "image": "/src/assets/Features/air-condition.png"
+  },
+  {
+    "title": "On-Demand Room Service",
+    "description": "Enjoy delicious food and prompt service right at your door — available day and night.",
+    "image": "/src/assets/Features/room-service.gif"
+  },
+  {
+    "title": "Secure Parking Area",
+    "description": "Dedicated parking space with 24/7 security surveillance for your peace of mind.",
+   "image": "/src/assets/Features/map.gif"
+  }
+]
